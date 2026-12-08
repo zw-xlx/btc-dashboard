@@ -469,6 +469,7 @@ const RAW_DATA = [
   { date:"2026-12-05", btc_price:43616, btc_change:-16.91, drawdown:-65.4, fear:9, fear_label:"极度恐惧", ahr999:0.1424, mvrv:1.13, wma200:68462, mstr_btc:852500, mstr_price:64.4, mstr_shares:429833959, mstr_mnav:1.14, mstr_debt_ratio:0.18, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:68300831965 },
   { date:"2026-12-06", btc_price:43704, btc_change:-0.47, drawdown:-65.3, fear:8, fear_label:"极度恐惧", ahr999:0.1432, mvrv:1.12, wma200:68461, mstr_btc:852500, mstr_price:64.4, mstr_shares:429833959, mstr_mnav:1.13, mstr_debt_ratio:0.18, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:68800347094 },
   { date:"2026-12-07", btc_price:46727, btc_change:6.89, drawdown:-62.9, fear:6, fear_label:"极度恐惧", ahr999:0.1639, mvrv:1.13, wma200:68600, mstr_btc:852500, mstr_price:64.4, mstr_shares:429833959, mstr_mnav:1.06, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:68840586711 },
+  { date:"2026-12-08", btc_price:46912, btc_change:0.24, drawdown:-62.8, fear:7, fear_label:"极度恐惧", ahr999:0.1654, mvrv:1.13, wma200:68602, mstr_btc:853000, mstr_price:65.07, mstr_shares:434205330, mstr_mnav:1.06, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69320929039 },
 ];
 // ========== 数据结束 ==========
 
@@ -685,6 +686,7 @@ const dates = RAW_DATA.map(d => d.date);
     { x:'2026-11-21', y:850849 },
     { x:'2026-11-25', y:851305 },
     { x:'2026-12-01', y:852500 },
+    { x:'2026-12-08', y:853000 },
   ];
   new Chart(document.getElementById('chart-mstr-btc').getContext('2d'), {
     type:'line',
@@ -778,6 +780,7 @@ const dates = RAW_DATA.map(d => d.date);
     { x:'11/16', btc:485, funding:{STRC:0.0, MSTR:244.7} },
     { x:'11/23', btc:457, funding:{STRC:0.0, MSTR:176.7} },
     { x:'11/30', btc:1195, funding:{STRC:0.0, MSTR:22.8} },
+    { x:'12/07', btc:500, funding:{STRC:0.0, MSTR:319.7} },
   
   ];
   // 把每周 funding 按总比例换算为 BTC 数量（堆叠柱子按 BTC 计）
