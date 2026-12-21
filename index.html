@@ -482,6 +482,7 @@ const RAW_DATA = [
   { date:"2026-12-18", btc_price:44970, btc_change:0.29, drawdown:-64.3, fear:8, fear_label:"极度恐惧", ahr999:0.1537, mvrv:0.92, wma200:68707, mstr_btc:853500, mstr_price:58.8, mstr_shares:439753703, mstr_mnav:1.04, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69273048180 },
   { date:"2026-12-19", btc_price:46994, btc_change:4.53, drawdown:-62.7, fear:12, fear_label:"极度恐惧", ahr999:0.168, mvrv:0.92, wma200:68718, mstr_btc:853500, mstr_price:59.15, mstr_shares:439753703, mstr_mnav:0.99, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69323307058 },
   { date:"2026-12-20", btc_price:46811, btc_change:-0.4, drawdown:-62.9, fear:13, fear_label:"极度恐惧", ahr999:0.1667, mvrv:0.93, wma200:68716, mstr_btc:853500, mstr_price:59.15, mstr_shares:439753703, mstr_mnav:1.0, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69323307058 },
+  { date:"2026-12-21", btc_price:46042, btc_change:-1.61, drawdown:-63.5, fear:14, fear_label:"极度恐惧", ahr999:0.1613, mvrv:0.94, wma200:68827, mstr_btc:853500, mstr_price:59.15, mstr_shares:439753703, mstr_mnav:1.02, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69350374118 },
 ];
 // ========== 数据结束 ==========
 
@@ -984,6 +985,7 @@ const dates = RAW_DATA.map(d => d.date);
     { x:'2026-11-30', y:1351311 },
     { x:'2026-12-07', y:1351311 },
     { x:'2026-12-14', y:1351311 },
+    { x:'2026-12-21', y:1351311 },
   ];
   // 把 RAW_DATA 末尾最新值作为最末点（前端拼接）
   const _etfLastInArr = etfHistory[etfHistory.length - 1].y;
