@@ -483,6 +483,7 @@ const RAW_DATA = [
   { date:"2026-12-19", btc_price:46994, btc_change:4.53, drawdown:-62.7, fear:12, fear_label:"极度恐惧", ahr999:0.168, mvrv:0.92, wma200:68718, mstr_btc:853500, mstr_price:59.15, mstr_shares:439753703, mstr_mnav:0.99, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69323307058 },
   { date:"2026-12-20", btc_price:46811, btc_change:-0.4, drawdown:-62.9, fear:13, fear_label:"极度恐惧", ahr999:0.1667, mvrv:0.93, wma200:68716, mstr_btc:853500, mstr_price:59.15, mstr_shares:439753703, mstr_mnav:1.0, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69323307058 },
   { date:"2026-12-21", btc_price:46042, btc_change:-1.61, drawdown:-63.5, fear:14, fear_label:"极度恐惧", ahr999:0.1613, mvrv:0.94, wma200:68827, mstr_btc:853500, mstr_price:59.15, mstr_shares:439753703, mstr_mnav:1.02, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69350374118 },
+  { date:"2026-12-22", btc_price:45027, btc_change:-2.07, drawdown:-64.3, fear:12, fear_label:"极度恐惧", ahr999:0.1544, mvrv:0.9, wma200:68822, mstr_btc:853500, mstr_price:57.98, mstr_shares:439753703, mstr_mnav:1.02, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69117744768 },
 ];
 // ========== 数据结束 ==========
 
@@ -796,6 +797,7 @@ const dates = RAW_DATA.map(d => d.date);
     { x:'11/30', btc:1195, funding:{STRC:0.0, MSTR:22.8} },
     { x:'12/07', btc:500, funding:{STRC:0.0, MSTR:319.7} },
     { x:'12/14', btc:500, funding:{STRC:0.0, MSTR:364.9} },
+    { x:'12/21', btc:1500, funding:{STRC:0.0, MSTR:629.5} },
   
   ];
   // 把每周 funding 按总比例换算为 BTC 数量（堆叠柱子按 BTC 计）
