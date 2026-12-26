@@ -487,6 +487,7 @@ const RAW_DATA = [
   { date:"2026-12-23", btc_price:46819, btc_change:3.94, drawdown:-62.9, fear:10, fear_label:"极度恐惧", ahr999:0.1669, mvrv:0.87, wma200:68831, mstr_btc:853500, mstr_price:61.51, mstr_shares:439753703, mstr_mnav:1.02, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:68999958208 },
   { date:"2026-12-24", btc_price:47142, btc_change:0.66, drawdown:-62.6, fear:13, fear_label:"极度恐惧", ahr999:0.1692, mvrv:0.87, wma200:68833, mstr_btc:853500, mstr_price:61.41, mstr_shares:439753703, mstr_mnav:1.02, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:68692565044 },
   { date:"2026-12-25", btc_price:49559, btc_change:5.13, drawdown:-60.7, fear:15, fear_label:"极度恐惧", ahr999:0.187, mvrv:0.9, wma200:68845, mstr_btc:853500, mstr_price:65.9, mstr_shares:439753703, mstr_mnav:1.02, mstr_debt_ratio:0.17, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69242444427 },
+  { date:"2026-12-26", btc_price:49959, btc_change:0.8, drawdown:-60.4, fear:15, fear_label:"极度恐惧", ahr999:0.19, mvrv:0.92, wma200:68847, mstr_btc:855000, mstr_price:65.9, mstr_shares:450687165, mstr_mnav:1.01, mstr_debt_ratio:0.16, mstr_cost_basis:75527, etf_btc:1351311, usdc_mcap:69294455925 },
 ];
 // ========== 数据结束 ==========
 
@@ -705,6 +706,7 @@ const dates = RAW_DATA.map(d => d.date);
     { x:'2026-12-01', y:852500 },
     { x:'2026-12-08', y:853000 },
     { x:'2026-12-15', y:853500 },
+    { x:'2026-12-26', y:855000 },
   ];
   new Chart(document.getElementById('chart-mstr-btc').getContext('2d'), {
     type:'line',
